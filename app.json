@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Alquiler Vehiculo",
+    "slug": "alquiler-vehiculo-movil",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "alquilervehiculo",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1F3A"
+      }
+    },
+    "plugins": ["@react-native-community/datetimepicker"]
+  }
+}

@@ -1,0 +1,58 @@
+import { Vehicle } from '../../../types/vehicle';
+
+export const vehicleCategories = [
+  'Todos',
+  'Economico',
+  'Compacto',
+  'Sedan',
+  'SUV',
+  'Camioneta',
+  'Pickup',
+  'Minivan',
+  'Lujo',
+] as const;
+
+export const mockVehicles: Vehicle[] = [
+  {
+    id: '1',
+    brand: 'Toyota',
+    model: 'Corolla',
+    year: 2023,
+    color: 'Blanco',
+    imageUrl: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d',
+    pricePerDay: 280,
+    category: 'Sedan',
+    passengers: 5,
+    bags: 2,
+    transmission: 'Automatico',
+    fuel: 'Gasolina',
+  },
+  {
+    id: '2',
+    brand: 'Hyundai',
+    model: 'Tucson',
+    year: 2024,
+    color: 'Gris',
+    imageUrl: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf',
+    pricePerDay: 420,
+    category: 'SUV',
+    passengers: 5,
+    bags: 3,
+    transmission: 'Automatico',
+    fuel: 'Gasolina',
+  },
+  {
+    id: '3',
+    brand: 'Kia',
+    model: 'Picanto',
+    year: 2022,
+    color: 'Rojo',
+    imageUrl: 'https://images.unsplash.com/photo-1494976388531-d1058494cdd8',
+    pricePerDay: 190,
+    category: 'Economico',
+    passengers: 4,
+    bags: 1,
+    transmission: 'Manual',
+    fuel: 'Gasolina',
+  },
+];
